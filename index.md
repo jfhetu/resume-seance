@@ -4,7 +4,7 @@ title: Résumé Séance — Politique de confidentialité
 
 # Résumé Séance — Politique de confidentialité
 
-*Dernière mise à jour : 26 novembre 2026* · [English version below](#privacy-policy-english)
+*Dernière mise à jour : 27 novembre 2026* · [English version below](#privacy-policy-english)
 
 Résumé Séance lit certaines de vos données Apple Santé pour en faire un résumé texte que **vous** choisissez de copier ou de partager. L'app ne possède aucun serveur et ne transmet rien au développeur.
 
@@ -13,8 +13,9 @@ Résumé Séance lit certaines de vos données Apple Santé pour en faire un ré
 Avec votre autorisation, et en **lecture seule** (l'app n'écrit jamais dans Santé) :
 
 - vos entraînements (type, date, durée) ;
-- la fréquence cardiaque moyenne et maximale pendant ces entraînements ;
-- les distances (marche, course, vélo, ski) et le dénivelé positif ;
+- la fréquence cardiaque mesurée pendant ces entraînements (moyenne, maximale et mesure par mesure, pour calculer le temps passé par tranche de fréquence) ;
+- les distances (marche, course, vélo, ski) et les dénivelés positif et négatif ;
+- les tracés GPS de ces entraînements, **uniquement pour en tirer la distance parcourue et l'altitude** (divisions par kilomètre, profil d'élévation). Les positions sont ignorées dès la lecture : aucun lieu, aucune coordonnée et aucune carte ne figurent dans le résumé ni ne sont conservés ;
 - le score d'effort noté ou estimé par l'Apple Watch ;
 - votre poids et votre VO2 max les plus récents.
 
@@ -52,7 +53,7 @@ Pour toute question, ouvrez un ticket sur [github.com/jfhetu/resume-seance/issue
 
 # Résumé Séance — Privacy Policy
 
-*Last updated: November 26, 2026*
+*Last updated: November 27, 2026*
 
 Résumé Séance reads some of your Apple Health data to build a text summary that **you** choose to copy or share. The app has no server and sends nothing to the developer.
 
@@ -61,8 +62,9 @@ Résumé Séance reads some of your Apple Health data to build a text summary th
 With your permission, and **read-only** (the app never writes to Health):
 
 - your workouts (type, date, duration);
-- average and maximum heart rate during those workouts;
-- distances (walking, running, cycling, skiing) and elevation gain;
+- heart rate measured during those workouts (average, maximum and each reading, to compute the time spent in each heart rate range);
+- distances (walking, running, cycling, skiing) and elevation gain and loss;
+- the GPS routes of those workouts, **only to derive distance covered and altitude** (per-kilometer splits, elevation profile). Locations are discarded as soon as they are read: no place, coordinate or map appears in the summary or is kept;
 - the effort score rated on or estimated by Apple Watch;
 - your most recent body weight and VO2 max.
 
