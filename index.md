@@ -6,7 +6,7 @@ title: Résumé Séance — Politique de confidentialité
 
 *Dernière mise à jour : 27 novembre 2026* · [English version below](#privacy-policy-english)
 
-Résumé Séance lit certaines de vos données Apple Santé pour en faire un résumé texte que **vous** choisissez de copier ou de partager. L'app ne possède aucun serveur et ne transmet rien au développeur.
+Résumé Séance lit certaines de vos données Apple Santé pour en faire un résumé texte que **vous** choisissez de copier, de partager ou d'ajouter à votre calendrier. L'app ne possède aucun serveur et ne transmet rien au développeur.
 
 ## Données lues
 
@@ -25,15 +25,24 @@ Vous pouvez accorder ou retirer chaque autorisation à tout moment dans **Régla
 
 - Elles sont lues et mises en forme **uniquement sur votre appareil**.
 - Elles ne sont **jamais** envoyées au développeur ni à un tiers par l'app.
-- Elles ne sont pas stockées hors de Santé, ni dans iCloud.
+- Elles ne sont pas stockées hors de Santé, sauf dans les bilans que vous ajoutez vous-même à votre calendrier (voir plus bas).
 - Elles ne servent ni à la publicité, ni au profilage, et ne sont jamais vendues.
 - L'app ne contient aucun outil d'analyse, aucune publicité, aucun suivi et ne demande aucun compte.
 
-La seule information conservée par l'app est la période choisie (nombre de jours), enregistrée sur votre appareil.
+L'app conserve aussi, sur votre appareil seulement, vos réglages (période, informations incluses) et la liste des séances déjà envoyées (identifiant et date de début, oubliée après 180 jours), pour ne vous proposer que les nouvelles.
 
 ## Quand vous partagez le résumé
 
 Le résumé quitte l'app **seulement** lorsque vous touchez « Copier le résumé » ou « Partager… ». Il va alors là où vous le collez ou l'envoyez (par exemple un assistant IA, une messagerie ou une note). Ce service traite le texte selon ses propres conditions et sa propre politique de confidentialité ; lisez-les avant d'y envoyer des données de santé.
+
+## Bilans dans le calendrier
+
+Si vous touchez « Ajouter au calendrier », l'app demande l'accès complet à vos calendriers. Elle crée alors un calendrier « Bilans entraînement » et y enregistre, pour chaque séance choisie, un événement dont les notes reprennent le résumé de la séance (durée, distance, dénivelés, fréquence cardiaque, effort, divisions) et les mêmes valeurs en format de données. Aucun lieu n'y figure.
+
+- Le calendrier est créé **sur votre iPhone** (« Sur mon iPhone »). Si cet emplacement n'est pas disponible, parce que Calendriers iCloud est activé, l'app vous demande d'abord votre accord avant de le créer dans iCloud. Les bilans sont alors synchronisés par Apple sur vos appareils.
+- L'app relit uniquement ce calendrier, pour mettre à jour un bilan existant plutôt que de le dupliquer. Elle ne lit ni ne modifie vos autres événements.
+- Les autres apps auxquelles vous avez donné accès à vos calendriers, par exemple un assistant IA, peuvent lire ces bilans.
+- Vous pouvez supprimer les bilans ou le calendrier dans l'app Calendrier, et retirer l'accès dans **Réglages › Apps › Résumé Séance › Calendriers**.
 
 ## Enfants
 
@@ -55,7 +64,7 @@ Pour toute question, ouvrez un ticket sur [github.com/jfhetu/resume-seance/issue
 
 *Last updated: November 27, 2026*
 
-Résumé Séance reads some of your Apple Health data to build a text summary that **you** choose to copy or share. The app has no server and sends nothing to the developer.
+Résumé Séance reads some of your Apple Health data to build a text summary that **you** choose to copy, share or add to your calendar. The app has no server and sends nothing to the developer.
 
 ## Data read
 
@@ -74,15 +83,24 @@ You can grant or revoke each permission at any time in **Settings › Health ›
 
 - It is read and formatted **only on your device**.
 - It is **never** sent by the app to the developer or any third party.
-- It is not stored outside Health, nor in iCloud.
+- It is not stored outside Health, except in the recaps you add to your calendar yourself (see below).
 - It is never used for advertising or profiling, and is never sold.
 - The app contains no analytics, no ads, no tracking, and requires no account.
 
-The only information the app keeps is the period you choose (number of days), stored on your device.
+The app also keeps, on your device only, your settings (period, included details) and the list of workouts already exported (identifier and start date, forgotten after 180 days), so it can offer only new ones.
 
 ## When you share the summary
 
 The summary leaves the app **only** when you tap "Copy summary" or "Share…". It then goes wherever you paste or send it (for example an AI assistant, a messaging app, or a note). That service handles the text under its own terms and privacy policy; review them before sending health data to it.
+
+## Recaps in your calendar
+
+If you tap "Add to Calendar", the app asks for full access to your calendars. It then creates a "Workout Recaps" calendar and saves, for each workout you chose, an event whose notes contain the workout summary (duration, distance, elevation, heart rate, effort, splits) and the same values as structured data. No location is included.
+
+- The calendar is created **on your iPhone** ("On My iPhone"). If that location is unavailable because iCloud Calendars is turned on, the app first asks for your consent before creating it in iCloud. The recaps are then synced by Apple across your devices.
+- The app only reads back this calendar, to update an existing recap instead of duplicating it. It does not read or change your other events.
+- Other apps you have allowed to access your calendars, such as an AI assistant, can read these recaps.
+- You can delete the recaps or the calendar in the Calendar app, and revoke access in **Settings › Apps › Résumé Séance › Calendars**.
 
 ## Children
 
